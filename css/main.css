@@ -1,0 +1,416 @@
+* , ::after ,::before{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.header .header-content h2 {
+    
+    font-family: "Amatic SC", sans-serif;
+}
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.navbar{
+  position: fixed; 
+  top: 0;
+  left: 0;
+  right: 0;
+
+    background-color: aliceblue;
+}
+.header{
+    min-height: 100vh;
+    background-color: #eeeeee;
+}
+
+.navbar .navbar-content{
+    font-size: 20px;
+    
+}
+.navbar .container{
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.navbar .navbar-content ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+.navbar .navbar-logo h1{
+    margin: 15px 50px;
+}
+.navbar .navbar-content li{
+    margin-top: 35px;
+}
+.navbar .navbar-content .homecss{
+    border-bottom: 3px solid red;
+}
+.header .container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    gap: 200px;
+}
+.header .header-content{
+    margin: auto;
+    padding-left: 70px;
+}
+.header .header-photo{
+    margin: auto;
+    padding-top: 150px;
+    
+}
+.header .header-photo img{
+    width: 90%;
+}
+.navbar .navbar-logo span{
+    font-size: 45px;
+    color: brown;
+    padding: 0;
+    margin: 0;
+    
+}
+.navbar .navbar-logo h1{
+    padding-left: 80px;
+}
+.header .header-content h2{
+    font-size: 66px;
+}
+button{
+    padding: 15px;
+    
+border-bottom-left-radius: 30%;
+border-top-right-radius: 30%;
+border-bottom-right-radius: 30%;
+background-color: #ce1212;
+color: aliceblue;
+border: none;
+border-right: 80%;
+border-top: 70%;
+
+}
+
+.chefs .container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+    padding: 50px;
+}
+.chefs .chefscv {
+    
+    padding: 50px 10px;
+    gap: 20px;
+    
+    
+    
+}
+.chefs .chefscv .inner{
+    background-color: whitesmoke;
+    transition: transform 1s;
+    border-radius: 25px;
+}
+.chefs .chef-content p{
+    padding-bottom: 50px;
+    color: gray;
+}
+.chefs .chefscv img{
+    width: 100%;
+    display: block;
+    border-radius: 25px;
+    
+}
+.chefs .chef-content{
+    text-align: center;
+}
+
+.chefs .chefscv span{
+    font-size: 20px;
+    margin: 0;
+    color: gray;
+}
+.chefs .chefscv h3{
+font-size: 25px;
+}
+
+.chefs .chefscv .inner:hover{
+    transform: scale(1.1);
+}
+
+
+
+
+.Gallery{
+    margin-top: 40px;
+    background-color: #EEEEEE;
+}
+
+.Gallery .gallery-box{
+
+columns: 3;
+gap: 20px;
+}
+
+.Gallery .gallery-box .picture{
+    border: 2px solid whitesmoke;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.Gallery .gallery-box .picture img{
+    width: 100%;
+    display: block;
+}
+.Gallery .container{
+
+    width: 90%;
+    margin: auto;
+}
+.Gallery .title h2{
+    margin: 0;
+    color: black;
+    margin-bottom: 10px;
+    margin-top: 50px;
+color: gray;
+
+}
+.title{
+    text-align: center;
+    color: gray;
+}
+.title span{
+    color:#D02121 ;
+}
+.title p{
+    font-family: "Amatic SC", sans-serif;
+    font-size: 50px;
+    margin: 0;
+    margin-bottom: 35px;
+}
+
+.Gallery .gallery-box .picture .layer{
+    position:absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color:rgba(0, 0,0, 0.533);
+    transform:translateY(100%);
+    transition: transform 0.5s ease-in-out;
+    color: #eeeeee;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Gallery .gallery-box .picture:hover .layer{
+    transform: translateY(0);
+}
+.Gallery .gallery-box .picture:hover .layer h2{
+    margin: 0;
+}
+.padding-sec{
+    padding: 60px 0;
+}
+.contact-us .container{
+
+
+   width: 90%;
+   margin: auto;
+}
+
+.contact-us .flex{
+   display: flex; 
+   flex-wrap: wrap;
+   
+   
+   
+
+}
+.contact-us .flex .contact{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    padding-top: 50px;
+    color: gray;
+    width: 50%;
+    
+    
+}
+.contact-us .contact img{
+    width: 30px;
+    background-color: #ce1212;
+}
+.frame{
+    padding-top: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-me
+{
+   width: 95%; 
+    padding: 70px;
+}
+.contact-me form{
+    text-align: center;
+    width: 100%;
+}
+
+
+input[type=text] {
+  width: 100%;
+  padding: 30px 20px;
+  margin: 8px 0;
+    box-sizing: border-box;
+}
+ .contact-me .label2 input[type=email] {
+  width: 48%;
+  padding: 30px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  float: right;
+  
+    
+}
+ .contact-me .label1 input[type=text] {
+  width: 48%;
+  padding: 30px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  float: left;
+  
+    
+}
+ .contact-me button{
+    color: white;
+    background-color: #FF305B;
+    border: none;
+    padding: 20px  50px;
+    display: block;
+    border-radius: 10px;
+    margin-top: 35px;
+    margin: 20px 500px;
+    
+}
+textarea{
+    width: 100%;
+height: 100px;
+}
+  
+.footer{
+    
+    color: white;
+    background-color: black;
+}
+ .footer .footer-1{
+    
+ }
+ .footer .footer-2{
+    
+ }
+ .footer .footer-3{
+    
+ }
+ .footer img{
+    width: 40px;
+ }
+ .footer span{
+    display: block;
+ }
+ .footer .container{
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+ }
+ .footer .footer-1 .photo{
+    display: flex;
+    flex-wrap: wrap;
+ }
+ .footer .footer-2 .fuul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 250px;
+ }
+ .footer .button{
+    border-radius: 30px;
+ }
+
+ .footer .footer-3 .final .final-1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    margin-left: 50px;
+ }
+ 
+
+.footer .footer-3 .final2 .final-2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    margin-left: 50px;
+}
+
+
+
+
+.footer  .footer-3 .final3 .final-3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    margin-left: 50px;
+}
+
+
+.footer-2 input{
+    width: 500px;
+    height: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
